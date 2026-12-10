@@ -6,11 +6,7 @@
 
 ---
 
-## 🎬 Watch the Video
-
-Explore **The Ancient Well** through video!
-
-👉 [WATCH THE VIDEO HERE](https://lilelinh.github.io/videos/video.html)
+## 🎬 [WATCH THE VIDEO HERE](https://lilelinh.github.io/comic/video.html)
 
 ---
 
