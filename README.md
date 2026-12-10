@@ -10,7 +10,7 @@
 
 Explore **The Ancient Well** through video!
 
-👉 [WATCH THE VIDEO HERE](https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/video.html)
+👉 [WATCH THE VIDEO HERE](https://lilelinh.github.io/videos/video.html)
 
 ---
 
