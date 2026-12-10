@@ -2,6 +2,10 @@
 
 *A mysterious tale of secrets, discovery, and the unknown.*
 
+## 📖 [READ THE COMIC HERE](https://lilelinh.github.io/comic/)
+
+---
+
 ## 📖 About the Comic
 
 **The Ancient Well** is an original comic project that brings together storytelling, character design, and AI-assisted visual creation.
@@ -16,7 +20,7 @@ Every conversation and event is part of the original creative vision behind the 
 
 ## 🎨 Character Design
 
-All character designs are original and enhanced by AI**.
+All character designs are original and enhanced by AI.
 
 The characters have their own visual identities and designs, developed to match the atmosphere and story of the comic.
 
