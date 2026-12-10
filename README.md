@@ -6,6 +6,14 @@
 
 ---
 
+## 🎬 Watch the Video
+
+Explore **The Ancient Well** through video!
+
+👉 [WATCH THE VIDEO HERE](https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/video.html)
+
+---
+
 ## 📖 About the Comic
 
 **The Ancient Well** is an original comic project that brings together storytelling, character design, and AI-assisted visual creation.
