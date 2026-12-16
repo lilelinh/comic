@@ -36,6 +36,18 @@ AI-assisted generation is used to transform the original story, dialogue, and ch
 
 The creative concept, original story, dialogue, and character designs are part of the project's original creative work.
 
+## 🎙️ Voice Acting & Audio
+The voice acting is original and performed specifically for The Ancient Well.
+
+Some character voices are processed using voice-changing effects to create distinct voices and better represent the characters.
+
+The background music is AI-generated using Suno, helping establish the atmosphere and mood of the video.
+
+## 🎬 Video Editing
+The video adaptation of The Ancient Well is edited using CapCut.
+
+Video editing is used to combine the comic artwork, voice acting, background music, and visual transitions into a complete viewing experience.
+
 **Thank you for checking out The Ancient Well!**
 
 *Every ancient mystery has a story waiting to be discovered.*
